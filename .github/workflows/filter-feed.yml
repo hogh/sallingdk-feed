@@ -2,7 +2,7 @@ name: Update filtered feed
 
 on:
   schedule:
-    - cron: "0 */1 * * *"   # every 6 hours
+    - cron: "27 */1 * * *"     # every hour
   workflow_dispatch:        # allow manual runs
 
 permissions:
