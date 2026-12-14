@@ -10,7 +10,7 @@ import re
 import sys
 
 SOURCE = "https://feeds.datafeedwatch.com/62556/1da849292fd14069f33dfa777cde562c1bd6899d.xml"
-OUTPUT = "filtered_feed.xml"
+OUTPUT = "sallingdk_feed.xml"
 
 def should_keep(product_type: str) -> bool:
     if not product_type:
